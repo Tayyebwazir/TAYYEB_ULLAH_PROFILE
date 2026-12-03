@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460">
+ <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091525"/><stop offset=".5" stop-color="#164E63"/><stop offset="1" stop-color="#7138B5"/></linearGradient><clipPath id="clip"><rect x="20" y="20" width="960" height="300" rx="18"/></clipPath></defs>
+ <rect width="1000" height="460" rx="20" fill="#0D1117"/>
+ <g clip-path="url(#clip)"><rect x="20" y="20" width="960" height="300" fill="url(#g)"/>
+ <g transform="translate(20 20) scale(1.2 1)"><path d="M35 45 L103 130 L171 215 L239 70 L307 155 L375 240 L443 95 L511 180 L579 265 L647 120 L715 205 L783 62" fill="none" stroke="#67E8F9" stroke-width="2" opacity=".22"/>
+ <g fill="#67E8F9" opacity=".45"><circle cx="35" cy="45" r="4.5"/><circle cx="103" cy="130" r="4.5"/><circle cx="171" cy="215" r="4.5"/><circle cx="239" cy="70" r="4.5"/><circle cx="307" cy="155" r="4.5"/><circle cx="375" cy="240" r="4.5"/><circle cx="443" cy="95" r="4.5"/><circle cx="511" cy="180" r="4.5"/><circle cx="579" cy="265" r="4.5"/><circle cx="647" cy="120" r="4.5"/><circle cx="715" cy="205" r="4.5"/><circle cx="783" cy="62" r="4.5"/></g></g>
+ <path d="M20 290 Q260 235 500 290 T980 290 V330 H20Z" fill="#0D1117"/></g>
+ <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle"><text x="500" y="130" fill="#FFFFFF" font-size="60" font-weight="700">TAYYEB ULLAH</text><text x="500" y="185" fill="#A5F3FC" font-size="27" letter-spacing="4">AI / ML ENGINEER</text><text x="500" y="237" fill="#E2E8F0" font-size="25">Building Intelligent Systems with AI</text><text x="500" y="355" fill="#38BDF8" font-size="25" font-weight="600">AI/ML Engineer @ YBIX</text><text x="500" y="398" fill="#A78BFA" font-size="22" font-weight="600">Generative AI | RAG | LLMs | AI Agents</text><text x="500" y="435" fill="#E2E8F0" font-size="19">Lahore, Pakistan</text></g>
+</svg>
